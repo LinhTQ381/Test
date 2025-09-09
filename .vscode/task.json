@@ -1,0 +1,29 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build and Run C Program",
+            "type": "shell",
+            "command": "gcc ${file} -o ${fileBasenameNoExtension}.exe && start cmd /c ./${fileBasenameNoExtension}.exe & pause",
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "presentation": {
+                "reveal": "silent"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ]
+        },
+        {
+            "label": "Build C Program",
+            "type": "shell",
+            "command": "gcc ${file} -o ${fileBasenameNoExtension}.exe",
+            "group": "build",
+            "problemMatcher": [
+                "$gcc"
+            ]
+        }
+    ]
+}
