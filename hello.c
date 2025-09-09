@@ -1,5 +1,5 @@
 #include <stdio.h>
-
+/*Ban thay repo nay huu dung chu*/
 int main() {
     float C = 0;
     float F;
